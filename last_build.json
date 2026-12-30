@@ -1,6 +1,6 @@
 {
-  "last_build_commit": "fd290768fbb6df4ad955862b62bec297f518f327",
-  "build_date": "2026-11-11T16:56:29Z",
+  "last_build_commit": "b95b516f22daedd57969e12a2f19172cb5fc55e4",
+  "build_date": "2026-12-30T10:20:01Z",
   "docker_image": "marceauh/cuda-builder:13.2.1-cudnn-devel-ubi8",
   "dockerfile_hash": "322a26479ad6ec13a9848abf56d2cb6ca4a8687af8b1c1aa182b91c8135ea57e"
 }
